@@ -1,2 +1,2 @@
-# Py-Projects
+# Python Projects
 
